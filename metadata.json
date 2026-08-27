@@ -1,0 +1,6 @@
+{
+  "name": "Mindsway - AI Personalised Learning Platform",
+  "description": "Adaptive learning system tailoring educational topics into reading, audio narration, visual diagrams, interactive simulations, AI tutor, flashcards, and quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
